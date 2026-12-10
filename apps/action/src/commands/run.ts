@@ -19,9 +19,12 @@ import { MAX_ITEMS, STATE_DIR, budgetLeft, loadState, saveState, type State } fr
 function flatten(res: Awaited<ReturnType<Resolver["resolveMany"]>>): VideoItem[] {
   const seen = new Set<number>();
   const out: VideoItem[] = [];
-  for (const g of res.groups)
+  for (const g of res.groups) {
+    // 剧集只保留正片，避免把预告、花絮等 section 一并纳入。
+    if (res.kind === "bangumi" && !/^pgc:\d+$/.test(g.key)) continue;
     if (!g.key.includes("season:") || res.kind === "season" || (res.kind === "batch" && !g.title.includes("所属合集")))
       for (const it of g.items) if (!seen.has(it.cid)) (seen.add(it.cid), out.push(it));
+  }
   return out;
 }
 
