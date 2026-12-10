@@ -72,6 +72,9 @@ jobs:
           retention-days: 30
           include-hidden-files: true
           overwrite: true
+      - name: 补充 CSV、视频信息与收集记录
+        if: steps.run.outputs.has_results == 'true'
+        run: node apps/action/dist/main.js enrich
       - id: result
         if: steps.run.outputs.has_results == 'true'
         uses: actions/upload-artifact@v4
