@@ -7,14 +7,14 @@
    "mode": "history",
    "status": "login",
    "message": "等待扫码登录",
-   "qr": "https://passport.bilibili.com/x/passport-tv-login/h5/qrcode/auth?auth_code=b37420114a2e8b78eb45ccb6dc73ce31",
-   "qrExpiresAt": 1796905170495,
+   "qr": "https://passport.bilibili.com/x/passport-tv-login/h5/qrcode/auth?auth_code=ab78ba3415d706b8e7416c28c0433341",
+   "qrExpiresAt": 1796905345792,
    "lastRun": 48543331931,
    "items": 0,
    "danmaku": 0,
    "deleted": 0,
    "createdAt": 1796904818246,
-   "updatedAt": 1796904995670
+   "updatedAt": 1796905171018
   }
  }
 }
