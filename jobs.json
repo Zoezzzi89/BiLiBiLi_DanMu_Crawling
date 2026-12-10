@@ -14,6 +14,21 @@
    "deleted": 0,
    "createdAt": 1796904818246,
    "updatedAt": 1796905351333
+  },
+  "j48546995470": {
+   "id": "j48546995470",
+   "title": "弹幕抓取",
+   "mode": "history",
+   "status": "login",
+   "message": "等待扫码登录",
+   "qr": "https://passport.bilibili.com/x/passport-tv-login/h5/qrcode/auth?auth_code=0222503f7684d548d85c2a696213ec91",
+   "qrExpiresAt": 1796906257915,
+   "lastRun": 48546995470,
+   "items": 0,
+   "danmaku": 0,
+   "deleted": 0,
+   "createdAt": 1796906082197,
+   "updatedAt": 1796906083119
   }
  }
 }
