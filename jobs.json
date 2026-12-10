@@ -17,15 +17,17 @@
   },
   "j48546995470": {
    "id": "j48546995470",
-   "title": "弹幕抓取",
+   "title": "历史那些事 (72P)",
    "mode": "history",
-   "status": "running",
+   "status": "failed",
+   "message": "运行被取消",
+   "stateRun": 48546995470,
    "lastRun": 48546995470,
-   "items": 0,
-   "danmaku": 0,
+   "items": 72,
+   "danmaku": 67352,
    "deleted": 0,
    "createdAt": 1796906082197,
-   "updatedAt": 1796906132890
+   "updatedAt": 1796906229240
   }
  }
 }
