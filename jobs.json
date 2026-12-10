@@ -31,15 +31,17 @@
   },
   "j48548256750": {
    "id": "j48548256750",
-   "title": "弹幕抓取",
+   "title": "历史那些事 (8P)",
    "mode": "history",
-   "status": "running",
+   "status": "done",
+   "message": "历史弹幕已全部爬完",
+   "stateRun": 48548256750,
    "lastRun": 48548256750,
-   "items": 0,
-   "danmaku": 0,
+   "items": 8,
+   "danmaku": 411245,
    "deleted": 0,
    "createdAt": 1796906519380,
-   "updatedAt": 1796906644218
+   "updatedAt": 1796907279459
   }
  }
 }
