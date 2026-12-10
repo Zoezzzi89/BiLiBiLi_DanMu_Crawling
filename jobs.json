@@ -5,13 +5,15 @@
    "id": "j48543331931",
    "title": "弹幕抓取",
    "mode": "history",
-   "status": "running",
+   "status": "failed",
+   "message": "扫码超时 (3 次都没有完成). 重新运行一次即可.",
+   "stateRun": 48543331931,
    "lastRun": 48543331931,
    "items": 0,
    "danmaku": 0,
    "deleted": 0,
    "createdAt": 1796904818246,
-   "updatedAt": 1796905348244
+   "updatedAt": 1796905351333
   }
  }
 }
